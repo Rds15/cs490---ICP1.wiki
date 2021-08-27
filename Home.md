@@ -21,3 +21,7 @@ https://github.com/Rds15/cs490---ICP1/blob/main/documentation/push_to_main.png
 
 **- We created a file named 'index.html' and created a simple 'hello web' html page**
 ![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/index_file.png)
+
+**----- MORE GITHUB FUNCTIONS -----**
+
+After working with WEB STORM, we continued to learn more GitHub functions. 
