@@ -18,5 +18,6 @@ https://github.com/Rds15/cs490---ICP1/blob/main/documentation/push_to_main.png
 **----- WEB STORM -----**
 
 **- We started to learn the basics of WEB STORM, which is an IDE.**
+
 **- We created a file named 'index.html' and created a simple 'hello world' html page**
 ![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/index_file.png)
