@@ -1,5 +1,5 @@
-Welcome to the cs490---ICP1 wiki!
-By: Renny Soto
+**# # Welcome to the cs490---ICP1 wiki!**
+**# # By: Renny Soto**
 
 For our first ICP, we learned how the basic functions of Github.
 To start off, we made a repository, I named mine 'cs490 - ICP1'
