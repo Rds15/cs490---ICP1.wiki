@@ -9,6 +9,7 @@
 https://github.com/Rds15/cs490---ICP1/blob/main/documentation/github_desktop.png
 
 **-I learned how to commit to the main branch**
+
 ![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/commit_to_main.png)
 
 **-Then I learned to push an update to the main branch**
