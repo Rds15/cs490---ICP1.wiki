@@ -33,5 +33,5 @@
 ![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/create_branch.png)
 ![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/pull_request.png)
 
-**-At the Time, our main 'branch' and 'sub-branch' had no differences which GitHub let us know**
+**-At the Time, my main 'branch' and 'sub-branch' had no differences which GitHub let us know**
 **![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/pull_request_output.png)**
