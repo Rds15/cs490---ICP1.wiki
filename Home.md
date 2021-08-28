@@ -6,6 +6,7 @@
 ![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/repo_create.png)
 
 **- Next we used Github Desktop to **CLONE** the repo to our local machine.**
+**You can see that we are in the Github Desktop app and currently in our repository**
 
 ![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/github_desktop.png)
 
