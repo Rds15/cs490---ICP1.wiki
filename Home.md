@@ -43,6 +43,7 @@
 **-Finally I learned how to fork a repo!**
 
 ![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/forking_process.png)
+
 **-The Fork is a success!**
 
 ![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/forking_complete.png)
