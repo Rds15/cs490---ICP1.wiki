@@ -15,8 +15,7 @@ https://github.com/Rds15/cs490---ICP1/blob/main/documentation/github_desktop.png
 
 **-Then I learned to push an update to the main branch**
 
-https://github.com/Rds15/cs490---ICP1/blob/main/documentation/push_to_main.png
-
+![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/push_to_main.png)
 **----- Working with WEB STORM -----**
 
 **- We started to learn the basics of WEB STORM, which is an IDE.**
