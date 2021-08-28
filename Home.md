@@ -29,4 +29,4 @@ https://github.com/Rds15/cs490---ICP1/blob/main/documentation/push_to_main.png
 -After working with WEB STORM, we continued to learn more GitHub functions.
 
 -We learned to create branches and also make pull requests.
-https://github.com/Rds15/cs490---ICP1/blob/main/documentation/create_branch.png?raw=true
+![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/create_branch.png)
