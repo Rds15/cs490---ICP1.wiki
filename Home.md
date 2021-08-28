@@ -37,4 +37,5 @@
 **![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/pull_request_output.png)**
 
 **-Next, I learned how to submit an issue within my GitHub repo.**
+![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/create_issue.png)
 ![](https://github.com/Rds15/cs490---ICP1/blob/main/documentation/submit_issue.png)
